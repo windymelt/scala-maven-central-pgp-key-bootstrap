@@ -3,7 +3,7 @@ scalaVersion := "3.8.4"
 
 libraryDependencies ++= Seq(
   "tech.neander"        %% "cue4s"         % "0.0.9",
-  "com.softwaremill.ox" %% "core"          % "1.0.2",
+  "com.softwaremill.ox" %% "core"          % "1.0.9",
   "com.lihaoyi"         %% "os-lib"        % "0.11.6",
   "com.outr"            %% "scribe"        % "3.17.0",
   "io.circe"            %% "circe-core"    % "0.14.15",
