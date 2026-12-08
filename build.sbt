@@ -6,9 +6,9 @@ libraryDependencies ++= Seq(
   "com.softwaremill.ox" %% "core"          % "1.0.2",
   "com.lihaoyi"         %% "os-lib"        % "0.11.6",
   "com.outr"            %% "scribe"        % "3.17.0",
-  "io.circe"            %% "circe-core"    % "0.14.15",
-  "io.circe"            %% "circe-parser"  % "0.14.15",
-  "io.circe"            %% "circe-generic" % "0.14.15",
+  "io.circe"            %% "circe-core"    % "0.14.17",
+  "io.circe"            %% "circe-parser"  % "0.14.17",
+  "io.circe"            %% "circe-generic" % "0.14.17",
 )
 
 libraryDependencies += "org.scalameta" %% "munit" % "1.0.0" % Test
