@@ -11,7 +11,7 @@ libraryDependencies ++= Seq(
   "io.circe"            %% "circe-generic" % "0.14.15",
 )
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.0.0" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.0.4" % Test
 
 organization := "dev.capslock"
 homepage     := Some(url("https://github.com/windymelt/scala-maven-central-pgp-key-bootstrap"))
